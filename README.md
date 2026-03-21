@@ -1,6 +1,6 @@
 ## Hi there 👋 rikkkkka's here.
 - 😄 Pronouns: Feel free to use any. But perfer use **they/she/her** ranked.
-- 🔭 I’m currently working on **Olympiad in Infomatics / App Developing / Write some maybe useful codes. /Robot Develop(based on Arduino) /Harmony OS 5 Apps /WebSite**
+- 🔭 I’m currently working on **Olympiad in Infomatics / App Developing / Write some maybe useful codes.  /Harmony OS 5 Apps**
 - 🌱 I’m currently learning **Python / OI C++ / C# Winforms / ArkTS /Vue**
 - 💬 Ask me about everything of coding! Maybe some problems I can't answer :|
 - 📫 How to reach me: [Email](mailto:Zhangwy416@hotmail.com), QQ (3758565592), and [more (zh)](https://cnblogs.com/rikkkkka).
@@ -9,9 +9,9 @@
 
 ### Tech Stack
 
-![Skills](https://skillicons.dev/icons?i=github,c,cpp,cs,html,css,py,md,nodejs,git,linux,Typescript,vscode,Javascript)
+![Skills](https://skillicons.dev/icons?i=github,c,cpp,cs,html,css,py,md,git,linux,vscode,Javascript)
      
-I'm currently learning **C#** for some project, I find that **C#** is very nice, too.
+I'm currently learning **JabaScript** for some project, I find that **C#** is very nice, too.
 
 ### Working Environment
 
