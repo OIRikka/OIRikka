@@ -9,7 +9,7 @@
 
 ### Tech Stack
 
-![Skills](https://skillicons.dev/icons?i=github,c,cpp,cs,html,css,py,md,bash,git,linux,vim,vscode,Vue)
+![Skills](https://skillicons.dev/icons?i=github,c,cpp,cs,html,css,py,md,nodejs,git,linux,Typescript,vscode,Javascript)
      
 I'm currently learning **C#** for some project, I find that **C#** is very nice, too.
 
