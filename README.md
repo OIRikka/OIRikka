@@ -9,7 +9,7 @@
 
 ### Tech Stack
 
-![Skills](https://skillicons.dev/icons?i=github,c,cpp,cs,html,css,py,md,git,linux,vscode,Javascript,Typescript)
+![Skills](https://skillicons.dev/icons?i=github,c,cpp,cs,html,css,py,md,git,linux,vscode,js,nodejs)
      
 I'm currently learning **JavaScript** for some project, I find that **C#** is very nice, too.
 
