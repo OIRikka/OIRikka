@@ -9,9 +9,9 @@
 
 ### Tech Stack
 
-![Skills](https://skillicons.dev/icons?i=github,c,cpp,cs,html,css,py,md,git,linux,vscode,Javascript)
+![Skills](https://skillicons.dev/icons?i=github,c,cpp,cs,html,css,py,md,git,linux,vscode,Javascript,Typescript)
      
-I'm currently learning **JabaScript** for some project, I find that **C#** is very nice, too.
+I'm currently learning **JavaScript** for some project, I find that **C#** is very nice, too.
 
 ### Working Environment
 
